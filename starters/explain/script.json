@@ -1,0 +1,10 @@
+{
+  "voice": { "lang": "English", "who": "female", "mood": "friendly" },
+  "lead": 0.25, "tail": 1.6,
+  "lines": [
+    { "id": "hook", "say": "Want to learn something new? | Do these three things.", "show": "Want to learn *something new?* | Do these *three things.*", "pause": 0.45 },
+    { "id": "pick", "say": "One. | Pick one small thing, | not the whole subject.", "show": "One. | Pick *one small thing,* | not the whole subject.", "pause": 0.45 },
+    { "id": "write", "say": "Two. | Write it down | in your own words.", "show": "Two. | Write it down | in *your own words.*", "pause": 0.45 },
+    { "id": "tell", "say": "Three. | Explain it to someone. | Where you get stuck | is what to learn next.", "show": "Three. | *Explain it* to someone. | Where you get *stuck* | is what to learn next.", "pause": 0.4 }
+  ]
+}

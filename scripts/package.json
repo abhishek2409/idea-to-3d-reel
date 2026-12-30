@@ -1,0 +1,14 @@
+{
+  "name": "idea-to-3d-reel-tools",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "esbuild": "0.25.12",
+    "gl": "10.0.0-rc.4",
+    "sherpa-onnx-node": "2.0.4",
+    "three": "0.170.0"
+  }
+}

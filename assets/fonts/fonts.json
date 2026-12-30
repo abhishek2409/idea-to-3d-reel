@@ -1,0 +1,34 @@
+[
+ {
+  "file": "poster.woff2",
+  "family": "Reel Poster"
+ },
+ {
+  "file": "poster-ext.woff2",
+  "family": "Reel Poster Ext"
+ },
+ {
+  "file": "friendly.woff2",
+  "family": "Reel Friendly"
+ },
+ {
+  "file": "friendly-ext.woff2",
+  "family": "Reel Friendly Ext"
+ },
+ {
+  "file": "friendly-hindi.woff2",
+  "family": "Reel Friendly Hindi"
+ },
+ {
+  "file": "round.woff2",
+  "family": "Reel Round"
+ },
+ {
+  "file": "round-ext.woff2",
+  "family": "Reel Round Ext"
+ },
+ {
+  "file": "round-hindi.woff2",
+  "family": "Reel Round Hindi"
+ }
+]
